@@ -1,6 +1,6 @@
 # BYD Destroyer Suite
 
-I drive a BYD Destroyer 05. Its screen has no Google services, so I make my own apps for it, and patches for the ones I missed. They're free, and they work with each other.
+I drive a BYD Destroyer 05. It  has no Google services, so I make my own apps for it, and patches for the ones I missed. They're free, and they work with each other.
 
 ![Home screen with cards for the car, radio, camera and assistant](pictures/launcher.webp)
 
