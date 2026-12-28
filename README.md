@@ -12,7 +12,7 @@ I drive a BYD Destroyer 05. Its screen has no Google services, so I make my own 
 
 [Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is the home screen in the picture above.
 
-[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording.
+[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You have to install the BYD dashcam into the multimedia box below (blue green fakra(?) connector and currently it has no official way of mounting it in the car and you have to improvise by 3d printing)
 
 ![Services showing battery, fuel, gear, range and tyre pressure](pictures/services.png)
 
@@ -22,7 +22,7 @@ You need [Morphe](https://morphe.software) for these.
 
 [Google Maps](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) shows your music and your car next to the map. With Services it also estimates the battery and fuel you'll arrive with, hybrids included.
 
-[YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) sends the song and lyrics to Maps, and adds music widgets.
+[YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) sends the song and lyrics to Maps, adds music widgets, and adds seamless voice command using the Assistant.
 
 [Google Text-to-speech](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) gives Maps and the Assistant a proper voice.
 
