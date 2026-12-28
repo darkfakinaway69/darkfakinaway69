@@ -23,7 +23,7 @@ I drive a BYD Destroyer 05. Its screen has no Google services, so I make my own 
 
 [Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You need the BYD dashcam, plugged into the multimedia box (the blue-green plug, Fakra I think). There's no official mount for it, so you'll have to improvise, for example with a 3D-printed one.
 
-![Services showing battery, fuel, gear, range and tyre pressure](pictures/services.png)
+![Services showing battery, fuel, gear, range and tyre pressure](pictures/services-2.png)
 
 ## Patches
 
