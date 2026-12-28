@@ -10,9 +10,18 @@ I drive a BYD Destroyer 05. Its screen has no Google services, so I make my own 
 
 [Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It can change the climate if you have Services.
 
+<table>
+<tr><th>Neural</th><th>Neural: Destroyer (Cosmos black)</th><th>Material</th></tr>
+<tr>
+<td><img src="pictures/assistant-neural.webp" alt="Assistant in the Neural style"></td>
+<td><img src="pictures/assistant-destroyer.webp" alt="Assistant in the Neural Destroyer style, Cosmos black"></td>
+<td><img src="pictures/assistant-material.webp" alt="Assistant in the Material style"></td>
+</tr>
+</table>
+
 [Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is the home screen in the picture above.
 
-[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You have to install the BYD dashcam into the multimedia box below (blue green fakra(?) connector and currently it has no official way of mounting it in the car and you have to improvise by 3d printing)
+[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You need the BYD dashcam, plugged into the multimedia box (the blue-green plug, Fakra I think). There's no official mount for it, so you'll have to improvise, for example with a 3D-printed one.
 
 ![Services showing battery, fuel, gear, range and tyre pressure](pictures/services.png)
 
@@ -34,7 +43,7 @@ There's also a [wake word maker](https://github.com/darkfakinaway69/livekit-wake
 
 ## Will it work on my BYD?
 
-I can only test on my own car (DiLink 3.0, Android 10). Other models might work, but I can't promise it. If you want yours supported, [send me its logs](https://github.com/darkfakinaway69/BYD-Destroyer-Services#get-your-car-supported).
+Everything here has only been tested on my own car, a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support other cars too, but I need your help for that: [send me your car's logs](https://github.com/darkfakinaway69/BYD-Destroyer-Services#get-your-car-supported).
 
 Found a bug? Open an issue in that app's repo.
 
