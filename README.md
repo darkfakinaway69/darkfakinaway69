@@ -6,8 +6,6 @@ I drive a BYD Destroyer 05. Its screen has no Google services, so I make my own 
 
 ## Apps
 
-[Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) reads the car: battery, fuel, range, tyres. It also controls the climate and learns how much the car really uses. Most of the other apps get their car data from it, so install this one first.
-
 [Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It can change the climate if you have Services.
 
 <table>
@@ -19,11 +17,13 @@ I drive a BYD Destroyer 05. Its screen has no Google services, so I make my own 
 </tr>
 </table>
 
-[Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is the home screen in the picture above.
-
-[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You need the BYD dashcam, plugged into the multimedia box (the blue-green plug, Fakra I think). There's no official mount for it, so you'll have to improvise, for example with a 3D-printed one.
+[Services](https://github.com/darkfakinaway69/BYD-Destroyer-Services) reads the car: battery, fuel, range, tyres. It also controls the climate and learns how much the car really uses. Most of the other apps get their car data from it, so install this one first.
 
 ![Services showing battery, fuel, gear, range and tyre pressure](pictures/services-2.png)
+
+[Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is the home screen in the picture at the top.
+
+[Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You need the BYD dashcam, plugged into the multimedia box (the blue-green plug, Fakra I think). There's no official mount for it, so you'll have to improvise, for example with a 3D-printed one.
 
 ## Patches
 
@@ -31,13 +31,13 @@ You need [Morphe](https://morphe.software) for these.
 
 [Google Maps](https://github.com/darkfakinaway69/google-maps-automotive-for-byd-destroyer) shows your music and your car next to the map. With Services it also estimates the battery and fuel you'll arrive with, hybrids included.
 
+![Google Maps with the music and car cards on the right](pictures/maps-2.webp)
+
 [YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) sends the song and lyrics to Maps, adds music widgets, and adds seamless voice command using the Assistant.
 
 [Google Text-to-speech](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) gives Maps and the Assistant a proper voice.
 
 [Files by Google](https://github.com/darkfakinaway69/files-by-google-for-byd-destroyer) and [Files (DocumentsUI)](https://github.com/darkfakinaway69/documentsui-for-byd-destroyer) are two file managers that can open USB drives.
-
-![Google Maps with the music and car cards on the right](pictures/maps-2.webp)
 
 There's also a [wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker) for Windows, if you want to call the Assistant by another name.
 
