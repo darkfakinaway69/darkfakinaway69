@@ -37,7 +37,7 @@ You need [Morphe](https://morphe.software) for these.
 
 [Files by Google](https://github.com/darkfakinaway69/files-by-google-for-byd-destroyer) and [Files (DocumentsUI)](https://github.com/darkfakinaway69/documentsui-for-byd-destroyer) are two file managers that can open USB drives.
 
-![Google Maps with the music and car cards on the right](pictures/maps.webp)
+![Google Maps with the music and car cards on the right](pictures/maps-2.webp)
 
 There's also a [wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker) for Windows, if you want to call the Assistant by another name.
 
