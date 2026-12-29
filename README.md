@@ -27,6 +27,8 @@ All five apps are made with [Rust](https://www.rust-lang.org/).
 
 [Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You need the BYD dashcam, plugged into the multimedia box (the blue-green plug, Fakra I think). There's no official mount for it, so you'll have to improvise, for example with a 3D-printed one.
 
+![Camera in Photo mode, with a black view](pictures/camera.webp)
+
 [Voice](https://github.com/darkfakinaway69/BYD-Destroyer-Voice) reads directions and answers aloud, without internet. It comes with a GLaDOS voice, and you can import other Piper voices. Google Text-to-speech, under Patches, is still my first pick. This one is for when you want a different voice.
 
 ![Voice with the GLaDOS voice speaking](pictures/voice.png)
@@ -47,9 +49,9 @@ You need [Morphe](https://morphe.software) for these.
 
 ## Tools
 
-[Wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker) lets you call the Assistant by any name you like. Type an English phrase on your Windows PC, listen to how it sounds, and it trains a wake word you can import in the Assistant. It's free and runs on your own PC, which needs plenty of memory and preferably an NVIDIA graphics card.
+[LiveKit wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker) lets you call the Assistant by any name you like. Type an English phrase on your Windows PC, listen to how it sounds, and it trains a wake word you can import in the Assistant. It's free and runs on your own PC, which needs plenty of memory and preferably an NVIDIA graphics card.
 
-<img src="pictures/wakeword-maker.png" width="320" alt="Wake word maker, with boxes for the wake word and the words it should ignore">
+![LiveKit wake word maker, with the wake word on the left and the words it should ignore on the right](pictures/wakeword-maker-2.png)
 
 ## Will it work on my BYD?
 
