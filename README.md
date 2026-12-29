@@ -2,8 +2,6 @@
 
 I drive a BYD Destroyer 05. It  has no Google services, so I make my own apps for it, and patches for the ones I missed. They're free, and they work with each other.
 
-![Home screen with cards for the car, radio, camera and assistant](pictures/launcher.webp)
-
 ## Apps
 
 [Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It can change the climate if you have Services.
@@ -21,7 +19,9 @@ I drive a BYD Destroyer 05. It  has no Google services, so I make my own apps fo
 
 ![Services showing battery, fuel, gear, range and tyre pressure](pictures/services-2.png)
 
-[Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is the home screen in the picture at the top.
+[Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is a home screen with cards for the car, radio, camera and the Assistant.
+
+![Home screen with cards for the car, radio, camera and assistant](pictures/launcher.webp)
 
 [Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You need the BYD dashcam, plugged into the multimedia box (the blue-green plug, Fakra I think). There's no official mount for it, so you'll have to improvise, for example with a 3D-printed one.
 
