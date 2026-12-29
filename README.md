@@ -4,6 +4,10 @@ I drive a BYD Destroyer 05. It  has no Google services, so I make my own apps fo
 
 ## Apps
 
+All five are now made with [Rust](https://www.rust-lang.org/) at the core. It does the work behind the screens, like the range calculations in Services and the photo processing in Camera. Rust catches a lot of mistakes while I'm still building the app, the kind that would otherwise crash it in the car. It also runs directly on the head unit's processor, which suits heavy work like photos and speech.
+
+Voice already has it in the normal version. Assistant, Services, Launcher and Camera have it in their test versions first.
+
 [Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It can change the climate if you have Services.
 
 <table>
