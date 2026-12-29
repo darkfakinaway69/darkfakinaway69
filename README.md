@@ -25,6 +25,10 @@ I drive a BYD Destroyer 05. It  has no Google services, so I make my own apps fo
 
 [Camera](https://github.com/darkfakinaway69/BYD-Destroyer-Camera) takes photos, videos and time lapses with the dashcam. It's for fun, it doesn't replace your dashcam recording. You need the BYD dashcam, plugged into the multimedia box (the blue-green plug, Fakra I think). There's no official mount for it, so you'll have to improvise, for example with a 3D-printed one.
 
+[Voice](https://github.com/darkfakinaway69/BYD-Destroyer-Voice) reads directions and answers aloud, without internet. It comes with a GLaDOS voice, and you can import other Piper voices. Google Text-to-speech, under Patches, is still my first pick. This one is for when you want a different voice.
+
+![Voice with the GLaDOS voice speaking](pictures/voice.png)
+
 ## Patches
 
 You need [Morphe](https://morphe.software) for these.
@@ -35,11 +39,15 @@ You need [Morphe](https://morphe.software) for these.
 
 [YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) sends the song and lyrics to Maps, adds music widgets, and adds seamless voice command using the Assistant.
 
-[Google Text-to-speech](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) gives Maps and the Assistant a proper voice.
+[Google Text-to-speech](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) gives Maps and the Assistant a proper voice. This is the one I recommend.
 
 [Files by Google](https://github.com/darkfakinaway69/files-by-google-for-byd-destroyer) and [Files (DocumentsUI)](https://github.com/darkfakinaway69/documentsui-for-byd-destroyer) are two file managers that can open USB drives.
 
-There's also a [wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker) for Windows, if you want to call the Assistant by another name.
+## Tools
+
+[Wake word maker](https://github.com/darkfakinaway69/livekit-wakeword-maker) lets you call the Assistant by any name you like. Type an English phrase on your Windows PC, listen to how it sounds, and it trains a wake word you can import in the Assistant. It's free and runs on your own PC, which needs plenty of memory and preferably an NVIDIA graphics card.
+
+<img src="pictures/wakeword-maker.png" width="320" alt="Wake word maker, with boxes for the wake word and the words it should ignore">
 
 ## Will it work on my BYD?
 
