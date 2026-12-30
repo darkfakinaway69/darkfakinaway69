@@ -1,6 +1,6 @@
 # BYD Destroyer Suite
 
-I drive a BYD Destroyer 05. It  has no Google services, so I make my own apps for it, and patches for the ones I missed. They're free, and they work with each other.
+I drive a BYD Destroyer 05. It only has Android 10, a very old version that limits what apps can do, and it has no Google services. So I make my own apps for it, and patches for the ones I missed, and I made sure they work properly on it. They're free, and they work with each other.
 
 ## Apps
 
