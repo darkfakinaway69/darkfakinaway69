@@ -6,7 +6,7 @@ I drive a BYD Destroyer 05. It  has no Google services, so I make my own apps fo
 
 All five apps are made with [Rust](https://www.rust-lang.org/).
 
-[Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It can change the climate if you have Services.
+[Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It has seamless voice commands for music: ask for a song and it plays in the background, or tell it to pause or skip. For that, use my YouTube Music and Spotify patches below. It also tells you the weather, and it can change the car climate if you have Services.
 
 <table>
 <tr><th>Neural</th><th>Neural: Destroyer (Cosmos black)</th><th>Material</th></tr>
@@ -21,7 +21,7 @@ All five apps are made with [Rust](https://www.rust-lang.org/).
 
 ![Services showing battery, fuel, gear, range and tyre pressure](pictures/services-2.png)
 
-[Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is a home screen with cards for the car, radio, camera and the Assistant.
+[Launcher](https://github.com/darkfakinaway69/BYD-Destroyer-Launcher) is a home screen with cards for the car, radio, camera and the Assistant. It also has a new, fast split screen: two apps open side by side at once, and you drag the bar between them to change their sizes.
 
 ![Home screen with cards for the car, radio, camera and assistant](pictures/launcher.webp)
 
@@ -41,7 +41,7 @@ You need [Morphe](https://morphe.software) for these.
 
 ![Google Maps with the music and car cards on the right](pictures/maps-2.webp)
 
-[YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) sends the song and lyrics to Maps, adds music widgets, and adds seamless voice command using the Assistant.
+[YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) adds seamless voice commands using the Assistant: ask for a song and it plays in the background, so your map stays on the screen. It also adds 11 music widgets for your home screen, and sends Spotify's lyrics to Maps.
 
 [Google Text-to-speech](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) gives Maps and the Assistant a proper voice. This is the one I recommend.
 
