@@ -41,7 +41,9 @@ You need [Morphe](https://morphe.software) for these.
 
 ![Google Maps with the music and car cards on the right](pictures/maps-2.webp)
 
-[YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) adds seamless voice commands using the Assistant: ask for a song and it plays in the background, so your map stays on the screen. It also adds 11 music widgets for your home screen, and sends Spotify's lyrics to Maps.
+[YouTube Music and Spotify](https://github.com/darkfakinaway69/ytmusic-spotify-for-byd-destroyer) shows the song title on the instrument cluster, behind the steering wheel. It also adds seamless voice commands using the Assistant: ask for a song and it plays in the background, so your map stays on the screen. You also get 11 music widgets for your home screen, and it sends Spotify's lyrics to Maps.
+
+<img src="pictures/cluster-song.jpg" width="400" alt="Instrument cluster of a BYD Destroyer 05 with the song title under the gear">
 
 [Google Text-to-speech](https://github.com/darkfakinaway69/google-tts-for-byd-destroyer) gives Maps and the Assistant a proper voice. This is the one I recommend.
 
