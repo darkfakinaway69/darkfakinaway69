@@ -6,7 +6,7 @@ I drive a BYD Destroyer 05. It only has Android 10, a very old version that limi
 
 All five apps are made with [Rust](https://www.rust-lang.org/).
 
-[Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It has seamless voice commands for music: ask for a song and it plays in the background, or tell it to pause or skip. For that, use my YouTube Music and Spotify patches below. It also tells you the weather, and it can change the car climate if you have Services.
+[Assistant](https://github.com/darkfakinaway69/BYD-Destroyer-Assistant) is a voice assistant that runs on Gemini with your own API key. It has seamless voice commands for music: ask for a song and it plays in the background, or tell it to pause or skip. For that, use my YouTube Music and Spotify patches below. It also tells you the weather, and it can change the car climate if you have Services. You can use it in English, Español, Русский, 简体中文, Português (Brasil), ไทย and Bahasa Indonesia.
 
 <table>
 <tr><th>Neural</th><th>Neural: Destroyer (Cosmos black)</th><th>Material</th></tr>
