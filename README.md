@@ -1,6 +1,7 @@
 # BYD Destroyer Suite
 
 I drive a BYD Destroyer 05. It only has Android 10  (Dilink 3.0), a very old version that limits what apps can do, and it has no Google services. So I make my own apps for it, and patches for the ones I missed, and I made sure they work properly on it. They're free, and they work with each other.
+Everything here has only been tested on my own car, a BYD Destroyer 05 (DiLink 3.0, Android 10). I'd like to support other cars too, but I need your help for that: [send me your car's logs](https://github.com/darkfakinaway69/BYD-Destroyer-Services#get-your-car-supported).
 
 ## Apps
 
